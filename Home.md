@@ -2,8 +2,8 @@
 ## 1. Introduction
 이 페이지는 'Action Recognition' 연구를 위해 작성되었습니다. 소개되는 링크들은 모두 연구 목적으로만 사용되었음을 알립니다.  
 This page is a collection to study 'Action Recognition'. Notice that following links are used only for study purpose. 
-우선적인 목표는 일상적인 상황에서 발생할 수 있는 사고, 화재 등을 감지하는 비디오 감시 시스템을 개발하는 것
-Our main goal is to develop a surveillance system which 
+우선적인 목표는 일상적인 상황에서 발생할 수 있는 사고, 화재 등을 감지하는 비디오 감시 시스템을 개발하는 것입니다.
+Our main goal is to develop a surveillance system which detect accidents, fire etc..
 
 ## 2. Data set
 
