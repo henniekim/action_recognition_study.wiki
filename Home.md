@@ -8,7 +8,10 @@ Our main goal is to develop a surveillance system which detect accidents, fire e
 ## 2. Data set
 
 ### 2.1 Video Surveillance
-1. [i-LIDs](https://www.gov.uk/guidance/imagery-library-for-intelligent-detection-systems) : 영국 정부에서 진행 -> 현재는 [CPNI](https://www.bre.co.uk/page.jsp?id=2770)에서 test 만 진행 / 원래 데이터 자체도 유료 구매 해야함. / 현재 진행 불가
+1. [i-LIDs](https://www.gov.uk/guidance/imagery-library-for-intelligent-detection-systems) : 영국 정부에서 진행 -> 현재는 [CPNI](https://www.bre.co.uk/page.jsp?id=2770)에서 test 만 진행 / 원래 데이터 자체도 유료 구매 해야함. / 현재 진행 불가 -> BRE 담당자에게 데이터셋 구매 가능을 안내 받음 -> [application form](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/143872/ilids-dataset-application.pdf) / 
+Unfortunately BRE do not distribute the datasets. To obtain them, please forward a completed application form to DCD@directcorporatedesign.co.uk (you may need to check the cost and other details with DCD first as this was set up by the Home Office [CAST](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/143872/ilids-dataset-application.pdf) [now integrated with [Dstl](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/143872/ilids-dataset-application.pdf)], and not BRE).
+
+ 
 2. [i-LIDs tracking set](http://www.eecs.qmul.ac.uk/~xiatian/downloads_qmul_iLIDS-VID_ReID_dataset.html) -> 멀티 카메라 트래킹용이라 우리 목적이랑은 별로 잘 안맞을듯 
 2. [TRECVID_2007-9](https://www-nlpir.nist.gov/projects/trecvid/SV.2010.forms/) : 양식 작성 필요 **회신 대기중**
 3. [TRECVID](https://www-nlpir.nist.gov/projects/trecvid/) 여기가 메인, 각종 컨테스트 진행 
