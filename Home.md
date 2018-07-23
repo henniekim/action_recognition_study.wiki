@@ -41,16 +41,14 @@ Unfortunately BRE do not distribute the datasets. To obtain them, please forward
 7. ARTNet - [[code]]() [[paper]]()
 
 ### 3.2 Papers about surveillance
-1. 추가 바람
+1. [Real-Time Action Detection in Video Surveillance using Sub-Action Descriptor with Multi-CNN](https://arxiv.org/pdf/1710.03383) [2017] 아카이브지만 우리가 하려는거랑 가장 비슷한 듯
 
 ### 3.3 Collections
 1. [Awesome action recognition](https://github.com/jinwchoi/awesome-action-recognition) - 사람 액션 관련 다 있음 !! 
 2. [Deep Learning for Videos: A 2018 Guide to Action Recognition](http://blog.qure.ai/notes/deep-learning-for-videos-action-recognition-review) - **이건 꼭 봐야 한다 비디오를 위한 딥러닝, 방법론이 매우 잘 소개되어 있다.** - 여기서 소개하는 논문은 꼭 숙지하도록 하자 
 
-
- 
-
 ## 4. Progress
 
 - 데이터 셋 조사 (~2018.07.20)
 - 관련 기술 조사 (~2018.07.20)
+- Video Surveillance 분야로 한정하여 선행 기술 survey (~2018.07.27)
