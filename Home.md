@@ -30,7 +30,7 @@ Unfortunately BRE do not distribute the datasets. To obtain them, please forward
 
 ## 3. Related Works
 
-### 3.1 Papers - 추가 예정
+### 3.1 Papers about video 
 
 1. temporal segment network - [[code]]() [[paper]]()
 2. C3D - [[code]]() [[paper]]()
@@ -40,9 +40,14 @@ Unfortunately BRE do not distribute the datasets. To obtain them, please forward
 6. Inception-ResnetV2 - [[code]]() [[paper]]()
 7. ARTNet - [[code]]() [[paper]]()
 
-### 3.2 Collections
+### 3.2 Papers about surveillance
+1. 추가 바람
+
+### 3.3 Collections
 1. [Awesome action recognition](https://github.com/jinwchoi/awesome-action-recognition) - 사람 액션 관련 다 있음 !! 
 2. [Deep Learning for Videos: A 2018 Guide to Action Recognition](http://blog.qure.ai/notes/deep-learning-for-videos-action-recognition-review) - **이건 꼭 봐야 한다 비디오를 위한 딥러닝, 방법론이 매우 잘 소개되어 있다.** - 여기서 소개하는 논문은 꼭 숙지하도록 하자 
+
+
  
 
 ## 4. Progress
