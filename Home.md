@@ -41,7 +41,8 @@ Unfortunately BRE do not distribute the datasets. To obtain them, please forward
 7. ARTNet - [[code]]() [[paper]]()
 
 ### 3.2 Papers about surveillance
-1. [Real-Time Action Detection in Video Surveillance using Sub-Action Descriptor with Multi-CNN](https://arxiv.org/pdf/1710.03383) [2017] 아카이브지만 우리가 하려는거랑 가장 비슷한 듯
+1. [Real-Time Action Detection in Video Surveillance using Sub-Action Descriptor with Multi-CNN](https://arxiv.org/pdf/1710.03383) [2017] 아카이브지만 우리가 하려는거랑 가장 비슷한 듯  
+2. [Violent Interaction Detection in Video Based on Deep Learning](http://iopscience.iop.org/article/10.1088/1742-6596/844/1/012044/meta) TSN 적용, 기존 방법 서술 보는중
 
 ### 3.3 Collections
 1. [Awesome action recognition](https://github.com/jinwchoi/awesome-action-recognition) - 사람 액션 관련 다 있음 !! 
