@@ -47,6 +47,8 @@ Unfortunately BRE do not distribute the datasets. To obtain them, please forward
 3. [Action Recognition for Surveillance Applications Using Optic Flow and SVM](https://link.springer.com/chapter/10.1007/978-3-540-76390-1_45) 2007년 논문 조금 오래되었지만, application으로 scope 잘 좁혀서 적용한듯 
 4. [A computationally efficient approach to indoor/outdoor scene classification](https://ieeexplore.ieee.org/abstract/document/1047420/) 이것 또한 매우 옛날 거지만... outdoor / indoor인 지 분류
 5. [Human detection in surveillance videos and its applications - a review](https://asp-eurasipjournals.springeropen.com/track/pdf/10.1186/1687-6180-2013-176) surveillance 관련 리뷰 논문 - 특히 human detection에 초점이 맞춰져 있음 (surveillance의 다양한 application 들을 생각해볼 수 있음 - gait, gender classification, abnormal event, fall detection, person counting...)
+6. [Video Understanding: From Video Classification to Captioning](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=26&ved=2ahUKEwisgIv3zrbcAhWWd94KHUw8DKc4FBAWMAV6BAgFEAI&url=http%3A%2F%2Fcs231n.stanford.edu%2Freports%2F2017%2Fpdfs%2F709.pdf&usg=AOvVaw0CXFRO76-YhUKmLLQNlZdk) Video classification의 application을 찾아본 것, 정식으로 출판된 paper는 아닌듯 (CS231n final 프로젝트로 진행한 학생들의 paper인듯) C3D + LSTM 기법을 사용하여 Video에 captioning을 함.
+
 ### 3.3 Collections
 1. [Awesome action recognition](https://github.com/jinwchoi/awesome-action-recognition) - 사람 액션 관련 다 있음 !! 
 2. [Deep Learning for Videos: A 2018 Guide to Action Recognition](http://blog.qure.ai/notes/deep-learning-for-videos-action-recognition-review) - **이건 꼭 봐야 한다 비디오를 위한 딥러닝, 방법론이 매우 잘 소개되어 있다.** - 여기서 소개하는 논문은 꼭 숙지하도록 하자 
