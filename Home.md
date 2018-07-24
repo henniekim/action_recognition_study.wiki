@@ -50,7 +50,7 @@ Unfortunately BRE do not distribute the datasets. To obtain them, please forward
 6. [Video Understanding: From Video Classification to Captioning](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=26&ved=2ahUKEwisgIv3zrbcAhWWd94KHUw8DKc4FBAWMAV6BAgFEAI&url=http%3A%2F%2Fcs231n.stanford.edu%2Freports%2F2017%2Fpdfs%2F709.pdf&usg=AOvVaw0CXFRO76-YhUKmLLQNlZdk) Video classification의 application을 찾아본 것, 정식으로 출판된 paper는 아닌듯 (CS231n final 프로젝트로 진행한 학생들의 paper인듯) C3D + LSTM 기법을 사용하여 Video에 captioning을 함.
 7. [Real-world Anomaly Detection in Surveillance Videos](http://crcv.ucf.edu/projects/real-world/)   
 CVPR2018 논문 dataset은 ucf-crime (보는중) [논문](http://openaccess.thecvf.com/content_cvpr_2018/papers/Sultani_Real-World_Anomaly_Detection_CVPR_2018_paper.pdf)  
-[code link](https://github.com/WaqasSultani/AnomalyDetectionCVPR2018)  
+[code link](https://github.com/WaqasSultani/AnomalyDetectionCVPR2018)   : 이 논문에 대한 정리는 [여기](https://github.com/henniekim/action_recognition_study/wiki/Real-world-Anomaly-Detection-in-Surveillance-Videos)에서 진행하자.
 
 ### 3.3 Collections
 1. [Awesome action recognition](https://github.com/jinwchoi/awesome-action-recognition) - 사람 액션 관련 다 있음 !! 
