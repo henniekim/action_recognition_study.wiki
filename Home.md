@@ -45,7 +45,8 @@ Unfortunately BRE do not distribute the datasets. To obtain them, please forward
 (https://arxiv.org/pdf/1710.03383) [2017] 아카이브지만 우리가 하려는거랑 가장 비슷한 듯  
 2. [Violent Interaction Detection in Video Based on Deep Learning](http://iopscience.iop.org/article/10.1088/1742-6596/844/1/012044/meta) TSN 적용, 기존 방법 서술 보는중
 3. [Action Recognition for Surveillance Applications Using Optic Flow and SVM](https://link.springer.com/chapter/10.1007/978-3-540-76390-1_45) 2007년 논문 조금 오래되었지만, application으로 scope 잘 좁혀서 적용한듯 
-4. [A computationally efficient approach to indoor/outdoor scene classification](https://ieeexplore.ieee.org/abstract/document/1047420/) 이것 또한 매우 옛날 거지만...
+4. [A computationally efficient approach to indoor/outdoor scene classification](https://ieeexplore.ieee.org/abstract/document/1047420/) 이것 또한 매우 옛날 거지만... outdoor / indoor인 지 분류
+5. [Human detection in surveillance videos and its applications - a review](https://asp-eurasipjournals.springeropen.com/track/pdf/10.1186/1687-6180-2013-176) surveillance 관련 리뷰 논문 - 특히 human detection에 초점이 맞춰져 있음 (surveillance의 다양한 application 들을 생각해볼 수 있음 - gait, gender classification, abnormal event, fall detection, person counting...)
 ### 3.3 Collections
 1. [Awesome action recognition](https://github.com/jinwchoi/awesome-action-recognition) - 사람 액션 관련 다 있음 !! 
 2. [Deep Learning for Videos: A 2018 Guide to Action Recognition](http://blog.qure.ai/notes/deep-learning-for-videos-action-recognition-review) - **이건 꼭 봐야 한다 비디오를 위한 딥러닝, 방법론이 매우 잘 소개되어 있다.** - 여기서 소개하는 논문은 꼭 숙지하도록 하자 
