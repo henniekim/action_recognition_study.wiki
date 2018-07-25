@@ -11,6 +11,10 @@
 ### Multiple Instance Learning
 - At least one of these instances contains the anomaly.
 - In the negative bag, none of the instances contain an anomaly.
+### Deep MIL Ranking Model
+- Anomalous behavior는 주관적(subjective)이고 사람 마다 매우 크게 변할 수 (can vary largely)있어 정의 하기 어려움
+- 기존 anomaly detection은 classification이 아니라 low likelihood pattern detection으로 취급됨 
+- 제안하는 방법은 regression 문제로 다룸 : Anomalous video segments가 normal segments 보다 높은 anomaly score를 갖게 하고 싶음
 
 ## Dataset
 UCF Crime
