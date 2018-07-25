@@ -8,7 +8,9 @@
 - Mohammadi et al [A new behavior heuristic based approach to classify violent and non-violent videos]()
 
 ## Proposed Method 
-
+### Multiple Instance Learning
+- At least one of these instances contains the anomaly.
+- In the negative bag, none of the instances contain an anomaly.
 
 ## Dataset
 UCF Crime
