@@ -28,6 +28,14 @@
 - 각 video segment에 대해 3DConv feature를 추출함
 - 
 ## 4. Dataset
+### Previous Dataset
+- UMN : 5 단계의 비디오로 구성됨, 사람들이 돌아다니고 어느 시점에 서로 다른 방향으로 달린다. 비정상 상황은 오직 달리기만으로 characterized 됨
+- UCSD Ped1 Ped2 : 각 70, 28개의 surveillance 비디오 포함. 오직 한 장소에서만 촬영됨. 실제 환경을 잘 반영하지 못함
+- Avenue : 37개의 비디오로 이루어짐. UCSD 처럼 오직 한 장소에서만 촬영됨. 일부 비정상 상황은 비현실적이다 (ex. throwing paper)
+- Subway Exit / Subway Entrance : 각각 하나의 긴 surveillance 비디오. Walking in the wrong direction / skipping payment 등의 단순한 anomalies 캡쳐
+- BOSS : train에 탑재된 surveillance 카메라로 촬영. harassment, person with a disease, panic situation, + normal video 로 이루어짐. 모든 anomalies는 배우들이 연기함. 
+- Abnormal Crowd : crowd scene-only 31개의 비디오. 비정상 행동의 다양성이 부족하고, 일부는 비현실적이다.
+
 ### UCF Crime
 - long untrimmed surveillance video로 구성 
 - abuse, arrest, arson, assault, accident, burglary, explosion, fighting, robbery, shooting, stealing, shoplifting and vandalism 13개의 label로 구성됨
