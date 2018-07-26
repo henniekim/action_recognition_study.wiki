@@ -58,6 +58,8 @@ input [4096D]
 
 ### Comparison with the state-of-the-art
 ### Analysis of the Proposed Method
-
+### Anomaly Activity Recognition Results
+- 각 이벤트 당 50개의 비디오를 사용 / 각 75:25 비율로 train:test를 나눔
+- C3D Baseline (23%) / TCNN Baseline (28.4%) 
 ## 6. 이 논문을 직접 REFER한 프로젝트
 1. [Prediction of Anomalous Activities In A Video](https://www.irjet.net/archives/V5/i3/IRJET-V5I3819.pdf)
