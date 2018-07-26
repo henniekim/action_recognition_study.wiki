@@ -15,7 +15,10 @@
 - Anomalous behavior는 주관적(subjective)이고 사람 마다 매우 크게 변할 수 (can vary largely)있어 정의 하기 어려움
 - 기존 anomaly detection은 classification이 아니라 low likelihood pattern detection으로 취급됨 
 - 제안하는 방법은 regression 문제로 다룸 : Anomalous video segments가 normal segments 보다 높은 anomaly score를 갖게 하고 싶음
-
+### Bags Formations
+- 각 비디오를 겹치지 않는(non-overlapping) 같은 개수의 temporal segments로 나눔, 그리고 이 segments를 bag instances로 사용.
+- 각 video segment에 대해 3DConv feature를 추출함
+- 
 ## 4. Dataset
 UCF Crime
 - long untrimmed surveillance video로 구성 
