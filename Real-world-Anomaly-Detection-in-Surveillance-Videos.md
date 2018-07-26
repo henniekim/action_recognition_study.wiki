@@ -9,6 +9,7 @@
 
 ## 3. Proposed Method 
 ### Multiple Instance Learning
+- [Hinge loss](https://en.wikipedia.org/wiki/Hinge_loss) function
 - At least one of these instances contains the anomaly.
 - In the negative bag, none of the instances contain an anomaly.
 ### Deep MIL Ranking Model
