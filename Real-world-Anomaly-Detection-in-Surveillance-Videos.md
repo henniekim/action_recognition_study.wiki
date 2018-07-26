@@ -38,6 +38,26 @@
 ![ucfcrime](https://user-images.githubusercontent.com/33209778/43184821-dbe89b2e-9024-11e8-99b2-90abad87a4cb.png)
 
 ## 5. Experiments
+### Implementation detail
+- C3D 네트워크의 FC6레이어에서 visual feature를 추출함
+- 비디오 프레임을 240 x 320 으로 resize 하고, frame rate 30으로 고정함
+- 16 frame 마다 C3D feature를 추출  
+input [4096D]  
+[ReLU]  
+[fc1 512]  
+[dropout 0.6]  
+[fc2 32]  
+[dropout 0.6]  
+[Sigmoid]  
+[fc3 1]   
+- Adagrad 0.001, Lambda1 = Lambda2 = 8 x 10e-5, Lambda3 = 0.01
+- 각 비디오를 32개의 겹치지 않는 segment로 나눔 (실험 값)
+- multi-scale overlap도 고려했지만, 실험 결과 잘 나오지 않았다.
+- 임의로 30의 p / n bag을 선택하여 mini batch로 사용
+- eq 6, 7의 loss를 계산, whole batch에 대해 loss를 back-propagate함
+
+### Comparison with the state-of-the-art
+### Analysis of the Proposed Method
 
 ## 6. 이 논문을 직접 REFER한 프로젝트
 1. [Prediction of Anomalous Activities In A Video](https://www.irjet.net/archives/V5/i3/IRJET-V5I3819.pdf)
