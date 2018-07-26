@@ -20,7 +20,7 @@
 - 각 video segment에 대해 3DConv feature를 추출함
 - 
 ## 4. Dataset
-UCF Crime
+### UCF Crime
 - long untrimmed surveillance video로 구성 
 - abuse, arrest, arson, assault, accident, burglary, explosion, fighting, robbery, shooting, stealing, shoplifting and vandalism 13개의 label로 구성됨
 - 10명의 computer vision expertise에게 annotating을 맡긴 후 결과를 평균냄
