@@ -23,7 +23,8 @@ UCF Crime
 - 10명의 computer vision expertise에게 annotating을 맡긴 후 결과를 평균냄
 - training set 800 normal, 810 anomalous videos
 - testing set 150 normal, 140 anomalous videos
-- 몇몇 비디오는 multiple anomalies를 가짐
+- 몇몇 비디오는 multiple anomalies를 가짐  
+![](https://user-images.githubusercontent.com/33209778/43184821-dbe89b2e-9024-11e8-99b2-90abad87a4cb.png)
 
 ## 5. Experiments
 
