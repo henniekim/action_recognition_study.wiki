@@ -64,7 +64,7 @@ CVPR2018 논문 dataset은 ucf-crime (보는중) [논문](http://openaccess.thec
 - 관련 기술 조사 (~2018.07.20)
 - Video Surveillance 분야로 한정하여 선행 기술 survey (~2018.07.27)
 - UCF-CRIME temporal annotation 진행 중
-
+- UCF-CRIME Data parsing : [참조](https://github.com/yjxiong/temporal-segment-networks/wiki/Working-on-custom-datasets.)
 ## 5. Miscellaneous
 1. [URL 형식에 맞게 변형해주는 사이트](https://www.url-encode-decode.com/)
 1. [URL을 통해 수식을 이미지로 변형해주는 사이트](http://latex.codecogs.com/svg.latex?)
