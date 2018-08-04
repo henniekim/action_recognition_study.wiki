@@ -17,4 +17,4 @@ Stealing   13 | 144 | 36 | 36 | 36 | 36
 Vandalism   14 | 67 | 17 | 17 | 17 | 16
 
 # File list
-(file list.txt)[https://github.com/henniekim/action_recognition_study/files/2259474/trimmed_ucfcrimes-list.txt]
+[file list.txt](https://github.com/henniekim/action_recognition_study/files/2259474/trimmed_ucfcrimes-list.txt)
