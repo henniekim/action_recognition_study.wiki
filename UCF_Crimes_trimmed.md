@@ -1,0 +1,20 @@
+# Table
+-- | #file | 1 | 2 | 3 | 4
+-- | -- | -- | -- | -- | --
+Abuse 1 | 57 | 14 | 14 | 14 | 15
+Arrest 2 | 46 | 12 | 11 | 12 | 11
+Arson 3 | 53 | 13 | 13 | 13 | 14
+Assault 4 | 52 | 13 | 13 | 13 | 13
+Burglary   5 | 102 | 26 | 25 | 26 | 25
+Explosion   6 | 54 | 14 | 13 | 14 | 13
+Fighting   7 | 72 | 18 | 18 | 18 | 18
+Normal_Videos_event   8 | 950 | 238 | 237 | 238 | 237
+RoadAccidents   9 | 157 | 39 | 39 | 39 | 40
+Robbery   10 | 170 | 43 | 42 | 43 | 42
+Shooting   11 | 57 | 14 | 14 | 14 | 15
+Shoplifting   12 | 64 | 16 | 16 | 16 | 16
+Stealing   13 | 144 | 36 | 36 | 36 | 36
+Vandalism   14 | 67 | 17 | 17 | 17 | 16
+
+# File list
+(file list.txt)[https://github.com/henniekim/action_recognition_study/files/2259474/trimmed_ucfcrimes-list.txt]
