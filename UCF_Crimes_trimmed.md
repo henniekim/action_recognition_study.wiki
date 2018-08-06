@@ -1,7 +1,8 @@
 # Table
- total = 2045  
   
-  -- | #file | 1 | 2 | 3 | 4
+  
+
+  | #file | 1 | 2 | 3 | 4
 -- | -- | -- | -- | -- | --
 Abuse 1 | 57 | 14 | 14 | 14 | 15
 Arrest 2 | 46 | 12 | 11 | 12 | 11
@@ -17,6 +18,9 @@ Shooting   11 | 57 | 14 | 14 | 14 | 15
 Shoplifting   12 | 64 | 16 | 16 | 16 | 16
 Stealing   13 | 144 | 36 | 36 | 36 | 36
 Vandalism   14 | 67 | 17 | 17 | 17 | 16
+total | 2045 | 513 | 508 | 513 | 511
+
+
 
 # File list
 [file list.txt](https://github.com/henniekim/action_recognition_study/files/2259474/trimmed_ucfcrimes-list.txt)
