@@ -20,3 +20,9 @@ Vandalism   14 | 67 | 17 | 17 | 17 | 16
 
 # File list
 [file list.txt](https://github.com/henniekim/action_recognition_study/files/2259474/trimmed_ucfcrimes-list.txt)
+  
+## split file  
+[ucfcrimes1.txt](https://github.com/henniekim/action_recognition_study/files/2260934/ucfcrimes1.txt)  
+[ucfcrimes2.txt](https://github.com/henniekim/action_recognition_study/files/2260935/ucfcrimes2.txt)  
+[ucfcrimes3.txt](https://github.com/henniekim/action_recognition_study/files/2260936/ucfcrimes3.txt)  
+[ucfcrimes4.txt](https://github.com/henniekim/action_recognition_study/files/2260937/ucfcrimes4.txt)  
