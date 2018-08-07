@@ -22,6 +22,10 @@ total | 2045 | 513 | 508 | 513 | 511
 
 
 
+* 각 label별 평균 프레임 수  
+![image](https://user-images.githubusercontent.com/33209778/43762263-6b3046dc-9a62-11e8-9d32-1a0289f8c7e4.png)
+  
+
 # File list
 [file list.txt](https://github.com/henniekim/action_recognition_study/files/2259474/trimmed_ucfcrimes-list.txt)
   
