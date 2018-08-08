@@ -38,4 +38,5 @@ total | 2045 | 513 | 508 | 513 | 511
 ## csv file
 [전체 리스트(flow frame 경로) & classification용 50개 분할 리스트](https://github.com/henniekim/action_recognition_study/files/2265152/Trimmed_UCF_Crimes_list_csv.zip)  
   
-[Trimmed_UCF_Crimes_training_test.zip](https://github.com/henniekim/action_recognition_study/files/2265431/Trimmed_UCF_Crimes_training_test.zip)
+[Trimmed_UCF_Crimes_training_test.zip](https://github.com/henniekim/action_recognition_study/files/2268546/Trimmed_UCF_Crimes_training_test.zip) - label 0 부터 시작
+
