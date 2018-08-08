@@ -40,3 +40,12 @@ total | 2045 | 513 | 508 | 513 | 511
   
 [Trimmed_UCF_Crimes_training_test.zip](https://github.com/henniekim/action_recognition_study/files/2268546/Trimmed_UCF_Crimes_training_test.zip) - label 0 부터 시작
 
+## tsn-torch
+RGB 학습 명령어  
+```
+ucf101 RGB 
+/datahdd/Dataset/Trimmed_UCF_Crimes/trimmed_ucfcrimes_trainingset.txt
+/datahdd/Dataset/Trimmed_UCF_Crimes/trimmed_ucfcrimes_testset.txt
+--arch BNInception --num_segments 10 --gd 20 --lr 0.001 --lr_steps 30 60 --epochs 100 -b 16 -j 2 --dropout 0.8
+--snapshot_pref ucf101_bninception_
+```
