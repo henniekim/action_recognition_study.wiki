@@ -27,7 +27,7 @@ total | 2045 | 513 | 508 | 513 | 511
   
 
 # File list
-each class : [UCF_Crimes_list](https://github.com/henniekim/action_recognition_study/files/2326996/UCF_Crimes_list.tar.gz)
+each class : [UCF_Crimes_list](https://github.com/henniekim/action_recognition_study/files/2326996/UCF_Crimes_list.tar.gz)  
 [trimmed file list.txt](https://github.com/henniekim/action_recognition_study/files/2259474/trimmed_ucfcrimes-list.txt)
   
 ## split file  
