@@ -8,6 +8,6 @@
   
 ## 3. Classifier  
 ### 3-1. Temporal Segment Network(TSN)  
-
+[TSN 정리](https://github.com/Hgeun/tsn-pytorch-surveillance)  
   
 ### 3-2. Temporal Relational Network(TRN)  
